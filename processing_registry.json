@@ -1,0 +1,26 @@
+{
+  "102_Tran.csv": {
+    "store_id": 102,
+    "processed_date": "2025-11-13T13:24:35.186723",
+    "last_modified": 1761911293.7069242,
+    "record_count": 314286
+  },
+  "103_Tran.csv": {
+    "store_id": 103,
+    "processed_date": "2025-11-13T13:24:35.716274",
+    "last_modified": 1761911294.293154,
+    "record_count": 407130
+  },
+  "107_Tran.csv": {
+    "store_id": 107,
+    "processed_date": "2025-11-13T13:24:36.201128",
+    "last_modified": 1761911293.281549,
+    "record_count": 254633
+  },
+  "110_Tran.csv": {
+    "store_id": 110,
+    "processed_date": "2025-11-13T13:24:36.674430",
+    "last_modified": 1761911293.4343257,
+    "record_count": 132938
+  }
+}

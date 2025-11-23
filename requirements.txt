@@ -1,0 +1,23 @@
+# Dependencias para análisis con PySpark
+
+# PySpark - Motor de procesamiento distribuido
+pyspark==3.5.0
+
+# Análisis y manipulación de datos
+pandas==2.2.0
+numpy==1.26.3
+
+# Visualización
+matplotlib==3.8.2
+seaborn==0.13.1
+plotly==5.18.0
+
+# Dashboard Web
+streamlit==1.28.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Utilidades
+python-dateutil==2.8.2
+pytz==2023.3
